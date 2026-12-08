@@ -29,3 +29,7 @@ dev = [
     "pytest-mock>=3.12.0",
     "httpx>=0.28.0",
 ]
+
+[tool.uv]
+# security floor: CVE-2026-102269 / 102270 / 101918 は PyJWT 2.15.0 以降で修正
+constraint-dependencies = ["pyjwt>=2.15.1"]
